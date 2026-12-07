@@ -336,7 +336,7 @@
         <div class="step"><h3>Tell us the idea</h3><p>Send a description, photos, measurements or the broken part.</p></div>
         <div class="step"><h3>We design it</h3><p>Your part is modeled in Fusion 360, and you see it before anything prints.</p></div>
         <div class="step"><h3>We print and test</h3><p>Printed on the right machine and material, and checked for fit.</p></div>
-        <div class="step"><h3>You pick it up</h3><p>Ready to use. Need more? Reprints are quick because the design is on file.</p></div>
+        <div class="step"><h3>We ship it to you</h3><p>Ships anywhere in the U.S. Local delivery up to 50 miles away; send your ZIP code with your quote and we&rsquo;ll confirm. Reprints are quick because the design is on file.</p></div>
       </div>
     </div>
   </section>
@@ -365,6 +365,7 @@
           </label>
           <label>How many?<input name="qty" type="number" min="1" value="1" inputmode="numeric"></label>
         </div>
+        <label>ZIP code (for shipping or local delivery)<input name="zip" autocomplete="postal-code" inputmode="numeric" maxlength="10"></label>
         <label>Project details<textarea name="details" placeholder="Size, use, color, material, deadline… anything that helps."></textarea></label>
         <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
         <button class="btn btn-primary" type="submit" style="justify-self:start">Request my quote</button>
@@ -417,6 +418,7 @@
       name, contact,
       'what they need': f.elements.type.value,
       quantity: f.elements.qty.value,
+      'ZIP code': f.elements.zip.value.trim(),
       details: f.elements.details.value.trim(),
       _subject: 'New quote request: ' + f.elements.type.value + ' from ' + name,
       _template: 'table'
